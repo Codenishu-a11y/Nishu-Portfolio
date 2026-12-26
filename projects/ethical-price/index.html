@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethical Price Prediction Model | Nishu Patil</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../../ai-presenter.css">
+</head>
+<body data-ai-mode="ethical-ml">
+
+<!-- INTRO SCREEN -->
+<section id="ethical-intro">
+    <div class="intro-bg"></div>
+
+    <a href="../../index.html#projects" class="back-to-portfolio">
+        ← Back to Portfolio
+    </a>
+
+    <div class="intro-content">
+        <p class="intro-eyebrow">MACHINE LEARNING · SUSTAINABLE ANALYTICS</p>
+        <h1 class="intro-logo">ETHICAL <span>PRICE.</span></h1>
+        <h2 class="intro-tagline">Fair Wages. Green Materials. Transparent Pricing.</h2>
+        <p class="intro-description">
+            A machine learning exploration predicting fair product pricing by
+            combining production costs with sustainability metrics and fair-wage indicators.
+        </p>
+
+        <div class="intro-tech">
+            <span>PYTHON</span>
+            <span>SCIKIT-LEARN</span>
+            <span>REGRESSION MODEL</span>
+            <span>CHART.JS</span>
+        </div>
+
+        <button id="enter-ethical" type="button">
+            EXPLORE MODEL OVERVIEW →
+        </button>
+        <button id="skip-ethical-intro" type="button">
+            Skip to Live Predictor
+        </button>
+    </div>
+
+    <div class="intro-footer">ETHICAL PRICING INTELLIGENCE</div>
+</section>
+
+<!-- MODEL OVERVIEW -->
+<section id="ethical-overview">
+    <div class="overview-content">
+        <p class="overview-label">PROJECT OVERVIEW</p>
+        <h1>
+            Pricing Beyond
+            <span>Profit Margins.</span>
+        </h1>
+        <p class="overview-description">
+            Conventional pricing algorithms focus strictly on material cost and demand elasticity.
+            This model incorporates ethical labor wages and environmental sustainability into price estimation.
+        </p>
+
+        <div class="overview-grid">
+            <div class="overview-card">
+                <span>01</span>
+                <h3>THE PROBLEM</h3>
+                <p>
+                    Standard pricing models ignore hidden human and environmental costs,
+                    often rewarding low-wage or high-emission supply chains.
+                </p>
+            </div>
+            <div class="overview-card">
+                <span>02</span>
+                <h3>THE ML APPROACH</h3>
+                <p>
+                    Engineered weighted features across manufacturing cost, fair-wage compliance,
+                    eco-material ratio, and carbon efficiency using Python regression pipelines.
+                </p>
+            </div>
+            <div class="overview-card">
+                <span>03</span>
+                <h3>THE OUTCOME</h3>
+                <p>
+                    Generates a transparent Ethical Fair Price alongside a breakdown of
+                    where every rupee goes toward fair labor and sustainability.
+                </p>
+            </div>
+        </div>
+
+        <div class="overview-actions">
+            <button id="open-predictor-btn" type="button">
+                LAUNCH LIVE PREDICTOR →
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- LIVE PREDICTOR WORKSPACE -->
+<div class="predictor-shell" id="ethical-predictor">
+    <header class="topbar">
+        <div>
+            <p class="eyebrow">DATA SCIENCE · INTERACTIVE ML DEMO</p>
+            <h1>Ethical Price Prediction Model</h1>
+        </div>
+
+        <div class="topbar-actions">
+            <button type="button" class="nav-pill" id="back-to-overview-btn">Overview</button>
+            <a href="../../index.html#projects" class="back-pill">← Back to Portfolio</a>
+        </div>
+    </header>
+
+    <!-- PRESETS -->
+    <section class="presets-bar">
+        <span class="presets-label">SAMPLE PRODUCTS:</span>
+        <button type="button" class="preset-btn active" data-preset="cotton-tee">Organic Cotton Tee</button>
+        <button type="button" class="preset-btn" data-preset="sneakers">Recycled Sneakers</button>
+        <button type="button" class="preset-btn" data-preset="leather-bag">Artisan Tote Bag</button>
+        <button type="button" class="preset-btn" data-preset="ceramic-mug">Handcrafted Mug</button>
+    </section>
+
+    <!-- MAIN GRID -->
+    <main class="predictor-grid">
+        <!-- INPUT FEATURES -->
+        <section class="panel form-panel">
+            <h2>Model Input Features</h2>
+            <p class="panel-sub">Adjust supply-chain and sustainability parameters to predict a fair price.</p>
+
+            <form id="prediction-form">
+                <div class="field-group">
+                    <label for="product-category">Product Category</label>
+                    <select id="product-category">
+                        <option value="apparel">Apparel &amp; Fashion</option>
+                        <option value="footwear">Footwear</option>
+                        <option value="accessories">Accessories &amp; Bags</option>
+                        <option value="home">Home &amp; Lifestyle</option>
+                    </select>
+                </div>
+
+                <div class="field-group">
+                    <div class="label-row">
+                        <label for="base-cost">Base Manufacturing Cost (₹)</label>
+                        <strong id="base-cost-val">₹650</strong>
+                    </div>
+                    <input type="range" id="base-cost" min="150" max="5000" step="50" value="650">
+                </div>
+
+                <div class="field-group">
+                    <div class="label-row">
+                        <label for="fair-wage">Fair-Wage Compliance Index</label>
+                        <strong id="fair-wage-val">85%</strong>
+                    </div>
+                    <input type="range" id="fair-wage" min="20" max="100" step="1" value="85">
+                </div>
+
+                <div class="field-group">
+                    <div class="label-row">
+                        <label for="eco-material">Sustainable Material Ratio</label>
+                        <strong id="eco-material-val">80%</strong>
+                    </div>
+                    <input type="range" id="eco-material" min="0" max="100" step="1" value="80">
+                </div>
+
+                <div class="field-group">
+                    <label for="carbon-rating">Carbon Footprint Efficiency</label>
+                    <select id="carbon-rating">
+                        <option value="low">Low Emission (Solar / Local)</option>
+                        <option value="medium">Moderate Emission</option>
+                        <option value="high">High Emission (Long-Haul)</option>
+                    </select>
+                </div>
+
+                <div class="field-group">
+                    <label for="certification">Ethical Certification</label>
+                    <select id="certification">
+                        <option value="fairtrade">Fair Trade Certified</option>
+                        <option value="gots">GOTS / B-Corp Certified</option>
+                        <option value="none">No External Certification</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="predict-submit-btn">
+                    Run Ethical Price Prediction ⚡
+                </button>
+            </form>
+        </section>
+
+        <!-- PREDICTION OUTPUT & CHARTS -->
+        <section class="results-column">
+            <div class="summary-cards">
+                <div class="metric-card highlight">
+                    <p>Predicted Ethical Price</p>
+                    <h2 id="predicted-price">₹1,390</h2>
+                    <span id="price-delta">+₹285 fair-value uplift vs conventional</span>
+                </div>
+
+                <div class="metric-card">
+                    <p>Conventional Price</p>
+                    <h2 id="conventional-price">₹1,105</h2>
+                    <span>Without ethical adjustments</span>
+                </div>
+
+                <div class="metric-card">
+                    <p>Ethics Grade</p>
+                    <h2 id="ethics-grade">A+</h2>
+                    <span id="ethics-score">Score: 89 / 100</span>
+                </div>
+            </div>
+
+            <div class="charts-grid">
+                <div class="panel chart-panel">
+                    <h3>Price Composition Breakdown</h3>
+                    <div class="chart-box">
+                        <canvas id="price-breakdown-chart"></canvas>
+                    </div>
+                </div>
+
+                <div class="panel feature-panel">
+                    <h3>Model Feature Weights</h3>
+                    <div class="feature-bars">
+                        <div class="feature-item">
+                            <div class="feature-head"><span>Base Cost</span><span>36%</span></div>
+                            <div class="bar-track"><div class="bar-fill" style="width: 36%"></div></div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-head"><span>Fair-Wage Index</span><span>28%</span></div>
+                            <div class="bar-track"><div class="bar-fill" style="width: 28%"></div></div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-head"><span>Eco-Material Ratio</span><span>20%</span></div>
+                            <div class="bar-track"><div class="bar-fill" style="width: 20%"></div></div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-head"><span>Carbon Efficiency</span><span>10%</span></div>
+                            <div class="bar-track"><div class="bar-fill" style="width: 10%"></div></div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-head"><span>Certification Trust</span><span>6%</span></div>
+                            <div class="bar-track"><div class="bar-fill" style="width: 6%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="panel code-panel">
+                <h3>Python Pipeline Reference</h3>
+                <pre><code>from sklearn.ensemble import RandomForestRegressor
+
+features = ["base_cost", "fair_wage_index", "eco_material_pct",
+            "carbon_score", "certification_tier", "category_code"]
+model = RandomForestRegressor(n_estimators=200, random_state=42)
+model.fit(X_train[features], y_ethical_price)</code></pre>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+<script src="../../ai-presenter.js"></script>
+
+</body>
+</html>
